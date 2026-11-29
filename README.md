@@ -1,43 +1,41 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="portfolio-light.svg">
-  <img src="portfolio-light.svg" width="100%" alt="Toriq Ayataal Mukhorobin, software developer in Klaten, Indonesia. Selected work: Jurnal PKL, QR Morph Studio, and TaniKu.">
-</picture>
+# Software built for use
 
-<p align="center">
-  <a href="https://ayta.my.id/en">Portfolio</a> ·
-  <a href="mailto:toriqayataalmukhorobin@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/toriq-ayataal-mukhorobin-b0b739438">LinkedIn</a>
-</p>
+I’m **Toriq Ayataal Mukhorobin**, a junior software developer in Klaten, Indonesia. I build web and mobile tools for real workflows, from internship reporting to creative browser software. I study software engineering at SMK Muhammadiyah 1 Sukoharjo.
 
-I build practical web and mobile software, from everyday workflows to interactive browser tools. I am a software engineering student at SMK Muhammadiyah 1 Sukoharjo, based in Klaten, Indonesia.
+[Portfolio](https://ayta.my.id/en) · [Email](mailto:toriqayataalmukhorobin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/toriq-ayataal-mukhorobin-b0b739438)
 
-### Selected work
+## Selected work
 
-**01 — [Jurnal PKL](https://ayta.my.id/en/projects/jurnal-pkl)**  
-An internship journal for daily activities, work-hour summaries, and PDF/Word reports. I designed and built its core workflow.  
-`React` · `TypeScript` · `Supabase` · `IndexedDB` · [Live app](https://jurnal.ayta.my.id/)
+### Jurnal PKL — live application
 
-**02 — [QR Morph Studio](https://ayta.my.id/en/projects/qr-morph-studio)**  
-A browser tool that turns QR data into decorative 3D voxel forms, with a separate 2D view checked by a local decoder.  
-`React` · `TypeScript` · `Three.js` · [Live app](https://qr-morph-studio.vercel.app/) · [Code](https://github.com/ayataal-dev/qr-morph-studio)
+An internship journal for daily activities, work-hour summaries, and PDF/Word reports. I designed the journal structure and built the entry, review, and export workflow.
 
-**03 — [IPM Portal](https://ayta.my.id/en/projects/ipm-portal)**  
-An organization portal with public information, member records, archives, and cash administration.  
-`PHP` · `MySQL / MariaDB` · `JavaScript` · [Live app](https://ipm-smk-mutuharjo.ct.ws/)
+**Built with:** React, TypeScript, Supabase, IndexedDB  
+**See it:** [Case study](https://ayta.my.id/en/projects/jurnal-pkl) · [Live app](https://jurnal.ayta.my.id/)
 
-**04 — [TaniKu](https://ayta.my.id/en/projects/taniku)**  
-An Android prototype for farm plots, local weather, schedules, and cultivation notes. Its product assumptions still need field validation.  
-`React Native` · `Expo` · `TypeScript` · `SQLite` · [Code](https://github.com/ayataal-dev/TaniKu) · [Android ARM64 preview](https://github.com/ayataal-dev/TaniKu/releases/tag/v0.1.0-preview.1)
+### QR Morph Studio — live application
 
-### Engineering practice
+A browser editor that turns QR data into decorative 3D voxel artwork. Its separate 2D scan view is checked with a local decoder; that check does not guarantee every camera or print condition.
 
-I turn requirements into user flows, build the interface and data path, and check the finished workflow. Each project above is labeled as a live application or a prototype; its case study or repository documents the current scope.
+**Built with:** React, TypeScript, Three.js  
+**See it:** [Case study](https://ayta.my.id/en/projects/qr-morph-studio) · [Live app](https://qr-morph-studio.vercel.app/) · [Source](https://github.com/ayataal-dev/qr-morph-studio)
 
-**Web:** TypeScript, JavaScript, React, Next.js, PHP, Laravel.  
-**Data:** MySQL, SQLite, Supabase, IndexedDB.  
-**Tools:** Git, GitHub, Vite, Linux. My development workstation runs CachyOS.
+### IPM Portal — live application
 
-### Contact
+An organization portal combining public information with member records, archives, and cash administration. I developed its public pages and management panel.
 
-I am open to internships and collaboration. Reach me by [email](mailto:toriqayataalmukhorobin@gmail.com) or [LinkedIn](https://www.linkedin.com/in/toriq-ayataal-mukhorobin-b0b739438).
+**Built with:** PHP, MySQL/MariaDB, JavaScript  
+**See it:** [Case study](https://ayta.my.id/en/projects/ipm-portal) · [Live app](https://ipm-smk-mutuharjo.ct.ws/)
+
+### TaniKu — Android prototype
+
+A mobile prototype for farm plots, weather, schedules, and field notes, with records stored on the device. Its farming guidance and product assumptions still need field validation.
+
+**Built with:** React Native, Expo, TypeScript, SQLite  
+**See it:** [Case study](https://ayta.my.id/en/projects/taniku) · [Source](https://github.com/ayataal-dev/TaniKu) · [ARM64 test APK](https://github.com/ayataal-dev/TaniKu/releases/tag/v0.1.0-preview.1)
+
+## Engineering practice
+
+I turn requirements into usable flows, implement the interface and data path, and verify the result. My main tools are TypeScript, React, Next.js, PHP, Laravel, SQL, Git, and Linux. I develop on CachyOS.
+
+I’m open to internships and collaboration. [Get in touch](mailto:toriqayataalmukhorobin@gmail.com).
