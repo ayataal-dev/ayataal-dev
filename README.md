@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://ayta.my.id/id">Portfolio</a> ·
-  <a href="https://github.com/toriqayataalmukhorobin-del?tab=repositories">Repositories</a> ·
+  <a href="https://github.com/ayataal-dev?tab=repositories">Repositories</a> ·
   <a href="https://www.linkedin.com/in/toriq-ayataal-mukhorobin-b0b739438">LinkedIn</a> ·
   <a href="mailto:toriqayataalmukhorobin@gmail.com">Email</a>
 </p>
@@ -27,7 +27,7 @@ An internship journal that brings daily activities, work-hour summaries, a calen
 **02 / [QR Morph Studio](https://ayta.my.id/id/projects/qr-morph-studio)** · Creative development · 2026  
 A browser editor that transforms a QR matrix into decorative 3D voxel forms while retaining a separate scannable 2D view. The editor includes local decode checks and export tools.  
 `React` · `TypeScript` · `Three.js` · `React Three Fiber` · `jsQR`  
-[Live application](https://qr-morph-studio.vercel.app/) · [Source code](https://github.com/toriqayataalmukhorobin-del/qr-morph-studio)
+[Live application](https://qr-morph-studio.vercel.app/) · [Source code](https://github.com/ayataal-dev/qr-morph-studio)
 
 **03 / [IPM Portal](https://ayta.my.id/id/projects/ipm-portal)** · Full-stack web app · 2026  
 A portal for PR IPM SMK Muhammadiyah 1 Sukoharjo, combining public organization information with member records, archives, and cash administration. I developed its public pages and management panel.  
@@ -37,7 +37,7 @@ A portal for PR IPM SMK Muhammadiyah 1 Sukoharjo, combining public organization 
 **04 / [TaniKu](https://ayta.my.id/id/projects/taniku)** · Android prototype · 2026  
 A mobile prototype for tracking farm plots, local weather, schedules, and cultivation notes with on-device storage. Its core records use SQLite, and its product assumptions still need field validation.  
 `React Native` · `Expo` · `TypeScript` · `SQLite`  
-[Source code](https://github.com/toriqayataalmukhorobin-del/TaniKu) · [Android preview APK](https://github.com/toriqayataalmukhorobin-del/TaniKu/releases/tag/v0.1.0-preview.1)
+[Source code](https://github.com/ayataal-dev/TaniKu) · [Android preview APK](https://github.com/ayataal-dev/TaniKu/releases/tag/v0.1.0-preview.1)
 
 More projects and their current status are documented on my [portfolio](https://ayta.my.id/id#work).
 
