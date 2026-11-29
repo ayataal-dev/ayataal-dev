@@ -1,103 +1,174 @@
-<a name="top"></a>
 
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=200&text=TORIQ%20AYATAAL&fontAlign=50&fontAlignY=38&fontSize=42&fontColor=00FF66&desc=%3E_PORTFOLIO_TERMINAL_v2.026&descAlign=50&descAlignY=65&descSize=16&color=090D16&stroke=00FF66&strokeWidth=2&animation=twinkling" width="100%" alt="Toriq Ayataal" />
+  <!-- Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&text=TORIQ%20AYATAAL&fontSize=42&fontColor=00FF66&color=090D16&desc=Junior%20Software%20Developer&descSize=18&descAlignY=72" width="100%" alt="Toriq Ayataal — Junior Software Developer" />
 
-<!-- Animasi terminal: teks diketik otomatis, berganti baris, dan mengulang -->
-<a href="https://github.com/toriqayataal">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1200&color=00FF66&background=090D16&center=true&vCenter=true&repeat=true&width=700&height=60&lines=%3E+whoami%3A+Toriq+Ayataal+Mukhorobin;%3E+role%3A+Full-Stack+Web+Developer;%3E+stack%3A+Laravel+%7C+Next.js+%7C+MySQL;%3E+os%3A+CachyOS+btw;%3E+status%3A+open+for+collaboration+%E2%9C%93" alt="Animasi terminal" />
-</a>
+  <!-- Typing Animation -->
+  <a href="https://ayta.my.id/id">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1400&color=00FF66&center=true&vCenter=true&width=650&lines=Building+software+for+real-world+needs;Web+Development+%7C+Quality+Assurance;Linux+Enthusiast+%7C+Always+Learning" alt="Developer interests" />
+  </a>
 
-<br/><br/>
+  <!-- Social Links -->
+  [![Portfolio](https://img.shields.io/badge/Portfolio-090D16?style=for-the-badge&logo=googlechrome&logoColor=00FF66)](https://ayta.my.id/id)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-090D16?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/toriq-ayataal-mukhorobin-b0b739438)
+  [![Email](https://img.shields.io/badge/Email-090D16?style=for-the-badge&logo=gmail&logoColor=00FF66)](mailto:toriqayataalmukhorobin@gmail.com)
 
-<!-- Badges -->
-<a href="mailto:toriqayataalmukhorobin@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Hubungi_Saya-090D16?style=for-the-badge&logo=gmail&logoColor=00FF66&labelColor=161B22" alt="Email" /></a>
-<a href="https://instagram.com/toriqayataal"><img src="https://img.shields.io/badge/INSTAGRAM-@toriqayataal-090D16?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=161B22" alt="Instagram" /></a>
-<img src="https://img.shields.io/badge/LOKASI-Klaten,_Indonesia-090D16?style=for-the-badge&logo=linux&logoColor=33B5E5&labelColor=161B22" alt="Lokasi" />
-
-<br/><br/>
-
-<a href="#about"><img src="https://img.shields.io/badge/%5B01%5D_ABOUT-090D16?style=for-the-badge&labelColor=161B22&color=00FF66" alt="About" /></a>
-<a href="#tech"><img src="https://img.shields.io/badge/%5B02%5D_TECH_STACK-090D16?style=for-the-badge&labelColor=161B22&color=00FF66" alt="Tech Stack" /></a>
-<a href="#journey"><img src="https://img.shields.io/badge/%5B03%5D_PERJALANAN-090D16?style=for-the-badge&labelColor=161B22&color=00FF66" alt="Perjalanan" /></a>
-<a href="#contact"><img src="https://img.shields.io/badge/%5B04%5D_KONTAK-090D16?style=for-the-badge&labelColor=161B22&color=00FF66" alt="Kontak" /></a>
+  Klaten, Indonesia · Open to internships & collaboration
 
 </div>
 
 ---
 
-<a name="about"></a>
+## 01 / About Me
 
-## 👋 About Me
+I'm **Toriq Ayataal Mukhorobin**, a junior software developer and vocational software engineering student at SMK Muhammadiyah 1 Sukoharjo.
 
-```bash
-toriq@archlinux:~$ cat profile.txt
+I build web applications that address practical needs, with an emphasis on usability, maintainability, and continuous learning.
 
-Nama     : Toriq Ayataal Mukhorobin
-Peran    : Full-Stack Web Developer & Linux Enthusiast
-Sekolah  : SMK (Rekayasa Perangkat Lunak / RPL 2)
-Fokus    : Laravel, Next.js, MySQL
-Motto    : "Code should be written for humans to read,
-            and machines to execute."
+```yaml
+role: Junior Software Developer
+focus: Web Development
+interests:
+  - Backend Development
+  - Software Engineering
+  - Quality Assurance
+  - Linux & Open Source
+environment: CachyOS
+learning:
+  - Software Architecture
+  - Microservices
 ```
 
-Saya membangun aplikasi web yang rapi, mudah dirawat, dan siap dikembangkan, serta suka mengatur sistem Linux.
+---
 
-<div align="right"><a href="#top">⬆ kembali ke atas</a></div>
+## 02 / Technical Toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | ![Languages](https://skillicons.dev/icons?i=ts,js,php,html,css&theme=dark) |
+| **Frontend** | ![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark) |
+| **Backend & Services** | ![Backend](https://skillicons.dev/icons?i=laravel,nodejs,supabase&theme=dark) |
+| **Databases** | ![Databases](https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb&theme=dark) |
+| **Tools & Environment** | ![Tools](https://skillicons.dev/icons?i=linux,git,github,vscode,postman&theme=dark) |
 
 ---
 
-<a name="tech"></a>
+## 03 / Selected Projects
 
-## 🛠️ Tech Stack
+### Jurnal PKL — 2026
 
-| Kategori | Teknologi |
-| :-- | :-- |
-| **Bahasa** | <img src="https://skillicons.dev/icons?i=html,css,js,php&theme=dark" alt="Bahasa" /> |
-| **Framework & UI** | <img src="https://skillicons.dev/icons?i=laravel,react,nextjs,bootstrap,tailwind&theme=dark" alt="Framework" /> |
-| **Linux & DevOps** | <img src="https://skillicons.dev/icons?i=linux,postgres,mysql,git,github,vscode&theme=dark" alt="Tools" /> |
+A productivity application designed to simplify student internship activity tracking, work-hour summaries, and report generation.
 
-<div align="right"><a href="#top">⬆ kembali ke atas</a></div>
+**Key features:**
+- Internship activity management
+- Work-hour tracking
+- Google authentication
+- Offline access
+- PDF and Word report generation
 
----
+**Tech Stack:** React · TypeScript · Vite · Supabase · IndexedDB
 
-<a name="journey"></a>
+[Live Application](https://jurnal.ayta.my.id) · [Case Study](https://ayta.my.id/id/projects/jurnal-pkl)
 
-## 🧭 Perjalanan
+### PerpustakaanKU — 2024
 
-```bash
-[toriq@archlinux workspace]$ git status -s
+A library management system designed to streamline book circulation, membership management, and library operations.
 
-M  goals/contribute-to-open-source ......... [SELESAI]
-M  goals/backend-architecture-design ....... [SELESAI]
-?? goals/master-microservices-system ....... [BERJALAN]
-?? goals/launch-production-apps ............ [BERJALAN]
-```
+**Key features:**
+- Book circulation management
+- QR-based membership
+- Administrative dashboard
+- Library branch mapping
 
-| Status | Pencapaian |
-| :-- | :-- |
-| ✅ Selesai | Berkontribusi ke proyek open source |
-| ✅ Selesai | Merancang arsitektur backend |
-| 🔄 Berjalan | Mendalami sistem microservices |
-| 🔄 Berjalan | Meluncurkan aplikasi ke production |
+**Tech Stack:** Laravel · PHP · MySQL · Tailwind CSS
 
-<div align="right"><a href="#top">⬆ kembali ke atas</a></div>
+### CareFlow — 2024
 
----
+A hospital information system prototype covering clinical and administrative workflows.
 
-<a name="contact"></a>
+**Key features:**
+- Electronic medical records
+- Pharmacy management
+- Inpatient management
+- Billing and reporting
 
-## 📫 Kontak
+**Tech Stack:** Laravel · PHP · MySQL · Tailwind CSS
 
-Terbuka untuk kolaborasi, pekerjaan freelance, dan proyek open source.
+### Telaga OS
 
-| | |
-| :-- | :-- |
-| 📧 Email | [toriqayataalmukhorobin@gmail.com](mailto:toriqayataalmukhorobin@gmail.com) |
-| 📸 Instagram | [@toriqayataal](https://instagram.com/toriqayataal) |
+A Debian-based desktop project exploring Linux system development, desktop environments, and user interface design.
+
+**Tech Stack:** Linux · Debian · Qt · QML
+
+[View Repository](https://github.com/toriqayataalmukhorobin-del/telaga-os)
+
+<br/>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1500&color=00FF66&background=090D16&center=true&vCenter=true&repeat=true&width=700&height=50&lines=Terima+kasih+sudah+berkunjung+%F0%9F%91%8B;Code+for+humans%2C+execute+for+machines;Happy+coding+%F0%9F%90%A7" alt="Footer" />
+
+  [![Explore Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-090D16?style=for-the-badge&logo=googlechrome&logoColor=00FF66)](https://ayta.my.id/id)
+  [![Repositories](https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-090D16?style=for-the-badge&logo=github&logoColor=00FF66)](https://github.com/toriqayataalmukhorobin-del?tab=repositories)
+
+</div>
+
+---
+
+## 04 / Experience & Recognition
+
+| Year | Experience / Achievement |
+| :--- | :--- |
+| 2026–2027 | QA Product Knowledge Training — Fingerspot.io |
+| 2026 | Most Progressive Team — Jagoan Hosting Innovation Competition |
+| 2026 | Grand Finalist — Jagoan Hosting Innovation Competition |
+| 2025–Present | Software Engineering Student — SMK Muhammadiyah 1 Sukoharjo |
+| 2024–Present | Independent and School Software Development Projects |
+
+[View Certificates & Achievements](https://ayta.my.id/id)
+
+---
+
+## 05 / Current Focus
+
+```bash
+ayataal@cachyos:~$ cat current-focus.txt
+
+[01] Building practical and maintainable web applications
+[02] Deepening backend engineering knowledge
+[03] Exploring software architecture and microservices
+[04] Learning software quality assurance
+[05] Exploring Linux and open-source development
+```
+
+I believe that becoming a better software developer is a continuous process of building, learning, experimenting, and improving.
+
+---
+
+## 06 / Let's Connect
+
+I'm open to internship opportunities, project collaboration, open-source contributions, and conversations about software development.
+
+<div align="center">
+
+  [![Portfolio](https://img.shields.io/badge/ayta.my.id-090D16?style=for-the-badge&logo=googlechrome&logoColor=00FF66)](https://ayta.my.id/id)
+  [![Email](https://img.shields.io/badge/Email-090D16?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:toriqayataalmukhorobin@gmail.com)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-090D16?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/toriq-ayataal-mukhorobin-b0b739438)
+  [![Instagram](https://img.shields.io/badge/Instagram-090D16?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/toriqayataal)
+
+</div>
+
+---
+
+<div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1500&color=00FF66&center=true&vCenter=true&width=600&lines=BUILD.+LEARN.+IMPROVE.+REPEAT.;Thank+you+for+visiting+my+profile!" alt="Footer animation" />
+
+  <br/>
+
+  <sub>Code should be written for humans to read, and machines to execute.</sub>
+
+  <br/><br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=00FF66" width="100%" alt="Footer divider" />
+
 </div>
